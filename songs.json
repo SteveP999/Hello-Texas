@@ -620,13 +620,13 @@
     "albumOrder": 8,
     "albumCover": "images/covers/hello-texas-that-texas-sound-ALBUM-cover.png",
     "type": "single",
-    "isLatest": true,
+    "isLatest": false,
     "cover": "images/covers/hello-texas-i-ll-see-you-there-cover.png",
     "audio": "https://www.dropbox.com/scl/fi/9ilpmdt0sxb2gm5gpllf4/hello-texas-ill-see-you-there-MP3-mastered.mp3?rlkey=qc6nrmacgok9fxx3men9ughlz&st=fig79uw7&raw=1",
     "audioSrc": "https://www.dropbox.com/scl/fi/9ilpmdt0sxb2gm5gpllf4/hello-texas-ill-see-you-there-MP3-mastered.mp3?rlkey=qc6nrmacgok9fxx3men9ughlz&st=fig79uw7&raw=1",
     "videos": [],
     "includeOnRadio": false,
-    "includeOnHomepage": true,
+    "includeOnHomepage": false,
     "explicit": false,
     "tags": [],
     "streaming": {
@@ -634,5 +634,26 @@
       "apple": "",
       "youtubeMusic": ""
     }
+  },
+  {
+    "id": "hello-texas-smoke-my-smoke",
+    "num": "01",
+    "title": "Smoke My Smoke",
+    "artist": "Hello Texas",
+    "album": "That Texas Sound",
+    "trackNumber": 99,
+    "albumOrder": 99,
+    "albumCover": "",
+    "type": "single",
+    "isLatest": true,
+    "cover": "images/covers/hello-texas-smoke-my-smoke-cover.png",
+    "audio": "https://www.dropbox.com/scl/fi/f4zgaz4tc76q2j1y8hr3b/hello-texas-smoke-my-smoke-MP3-mastered.mp3?rlkey=6lvbuth3lcrg5hbjldasgpdwh&raw=1",
+    "audioSrc": "https://www.dropbox.com/scl/fi/f4zgaz4tc76q2j1y8hr3b/hello-texas-smoke-my-smoke-MP3-mastered.mp3?rlkey=6lvbuth3lcrg5hbjldasgpdwh&raw=1",
+    "videos": [],
+    "includeOnRadio": false,
+    "includeOnHomepage": true,
+    "explicit": false,
+    "tags": [],
+    "streaming": {}
   }
 ]
